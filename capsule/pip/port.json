@@ -1,0 +1,18 @@
+{
+  "id": "Pocket Tsugite PIP18-v1-prototype",
+  "legacy_compatible": false,
+  "units": "mm",
+  "print": {
+    "orientation": "gear face down, fixed spine uppermost",
+    "assembly_operations_per_unit": 0,
+    "support": false, "removable_links": false,
+    "printer": "P2S", "nozzle": 0.4, "layer": 0.2, "material": "PLA",
+    "default_changes_per_plate": 0, "max_changes_per_plate": 2,
+    "minimum_batch": 6
+  },
+  "coordinates": {"bed_z":0, "input_direction":"-X","nominal_output_direction":"+X","joint_axis_to_face":9},
+  "gear": {"teeth":16,"module":1.1125,"pressure_angle_deg":17.5,"center_distance":18.0,"top_z":12.0,"source":"geometry.py"},
+  "coupling": {"source":"frame.scad","motion":"straight insertion along port axis","protrusion":2.5,"socket_offset":0.18,"latch":false},
+  "capsule": {"nominal_class":65,"estimated_inner_sphere":54,"estimated_clear_opening":52,"margin_per_side":0.75,"detachable_parts":0},
+  "quality": {"min_print_xy":0.30,"max_floating_regions":0,"min_each_shell_bed_contact":true,"slice_step":0.2,"physical_test":false}
+}

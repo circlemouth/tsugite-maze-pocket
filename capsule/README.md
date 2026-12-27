@@ -1,5 +1,7 @@
 # Pocket Tsugite 0.1 ｜ 手持ち式の継手迷路
 
+> これは組立式の旧版です。新しい小型規格は [PIP18｜組立不要版](pip/README.md) を参照してください。
+
 ![直線、左折、直線の順に接続](pose1.png)
 
 しぶちょー作「[繋がる継手迷路](https://omoshironics.com/tsugite/)」の[連結規格](https://github.com/sibucho86/tsugite-maze-standard/tree/b85faf35196f1b46113122ed77b5a5d2082c2f15)から派生。原作・本改変の文書と形状は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。追加コードは MIT（著作権者 Pocket Tsugite contributors, 2026、条文は ../LICENSE.md）。配布時はこの表示を添付する。

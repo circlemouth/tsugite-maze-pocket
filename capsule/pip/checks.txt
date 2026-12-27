@@ -1,0 +1,25 @@
+3MF OK 23
+16 16 0 gap 0.378 deg 21.5 contact 1.25
+12 24 0 gap 0.372 deg 26.3 contact 1.229
+12 30 0 gap 0.372 deg 26.3 contact 1.224
+17 30 0 gap 0.378 deg 18.7 contact 1.246
+20 20 0 gap 0.378 deg 15.2 contact 1.255
+20 20 1 gap 0.286 deg 176.0 contact 1.255
+20 20 2 gap 0.286 deg 266.0 contact 1.255
+Index 0.3724609062686275 0.3900453645049211
+Slide 0.25384544395588726
+Rock 0.25207641442725004
+Geneva to relay body clearance below port teeth 0.787 6.7
+Orbit to relay body clearance below port teeth 0.44 0.1
+TwoFifths to relay body clearance below port teeth 0.348 1.3
+Half to relay body clearance below port teeth 1.161 0.1
+Start to relay body clearance below port teeth 3.62 6.7
+orbit 0 0.317481448758678 0.3389908072572934
+orbit 1.7 0.3174782549312363 0.3389911463987069
+fixed frame overlap (mm2) 0
+fixed frame overlap (mm2) 0
+fixed frame overlap (mm2) 5.05484932623879e-06 (1, 2, np.float64(23.100000000000005))
+fixed frame overlap (mm2) 0
+fixed frame overlap (mm2) 0
+Reference pose, cross-unit gap, moving parts (mm) 0.3792
+Reference pose, cross-unit gap, moving parts (mm) 0.3792

@@ -1,5 +1,15 @@
 # Pocket Tsugite ｜ 手のひらでつなぐ継手迷路
 
+**新しい標準は [PIP18｜組立不要版](capsule/pip/README.md) です。** 65 mm級カプセルに1台ずつ入れ、歯車、軸、抜け止めを一緒に造形します。遊ぶときに各ユニットをつなぎます。全18種類、単体と混載で23枚の3MFを収録しました。
+
+[最初の3個を試す](capsule/pip/plates/Try3.3mf) · [分岐付き6個](capsule/pip/plates/Starter6.3mf) · [全18種類](capsule/pip/README.md) · [検査表](capsule/pip/results.csv)
+
+![組立不要版の連結例。着色は機構の説明用](capsule/pip/link1.jpg)
+
+P2S・0.4 mm・PLA単色・サポートなしを想定した成人用試作です。実機では未検証です。接続部は旧版と非互換です。
+
+## 旧版 ｜ 組み立て式の小型版
+
 65 mm級を想定した組み替え式の小型機構です。始端から分岐し、左右で往復と揺動を同時に動かせます。大径の上段は外して収納します。
 
 **[全18キットの一覧・組み立て方](capsule/plus/README.md)** · [初回試作用6個](capsule/plus/plates/Starter6.3mf) · [3MF全22枚](capsule/plus/plates/) · [検査記録](capsule/plus/results.txt)
