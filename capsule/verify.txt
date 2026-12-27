@@ -1,0 +1,4 @@
+base sphere/opening mm 48.265 47.042
+corner sphere/opening mm 45.902 44.613
+nominal contact ratio 1.5028610002992753 at +0.46 1.121629316330573
+3 distances x 200 phases OK; repeated 18 times per turn
