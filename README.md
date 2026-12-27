@@ -1,6 +1,10 @@
 # Pocket Tsugite ｜ 手のひらでつなぐ継手迷路
 
-65 mm級カプセル1個に1ユニット。直線と90°コーナーをつなぎ、端の歯車を指で回すと、次のユニットへ回転が伝わります。
+65 mm級を想定した組み替え式の小型機構です。始端から分岐し、左右で往復と揺動を同時に動かせます。大径の上段は外して収納します。
+
+**[全18キットの一覧・組み立て方](capsule/plus/README.md)** · [初回試作用6個](capsule/plus/plates/Starter6.3mf) · [3MF全22枚](capsule/plus/plates/) · [検査記録](capsule/plus/results.txt)
+
+![小型機構の組み合わせ](capsule/plus/view1.jpg)
 
 [小型版の規格と組み方](capsule/README.md) · [試作3個分](capsule/PocketTrial.3mf) · [6個分](capsule/PocketSix.3mf) · [STL](capsule/out/)
 

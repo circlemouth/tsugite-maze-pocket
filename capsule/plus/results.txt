@@ -1,0 +1,69 @@
+1. Mesh & assembled estimates (mm)
+closed connected meshes 38
+Start sphere/opening 32.21 30.35 candidate
+Relay sphere/opening 32.21 30.35 candidate
+Straight sphere/opening 48.27 47.04 candidate
+Left sphere/opening 45.9 44.61 candidate
+Right sphere/opening 45.9 44.61 candidate
+Split sphere/opening 45.9 44.61 candidate
+Half sphere/opening 57.01 55.46 pack separately
+Double sphere/opening 62.16 60.74 pack separately
+TwoFifths sphere/opening 58.55 57.05 pack separately
+FiveHalves sphere/opening 63.71 62.33 pack separately
+Ratio17 sphere/opening 55.13 53.53 pack separately
+Ratio30 sphere/opening 60.27 58.81 pack separately
+Pulse sphere/opening 54.25 52.62 pack separately
+TwinPulse sphere/opening 54.25 52.62 pack separately
+Geneva sphere/opening 65.81 64.1 pack separately
+Slide sphere/opening 49.82 49.3 candidate
+Rock sphere/opening 44.4 43.81 candidate
+Orbit sphere/opening 48.22 47.0 candidate
+2. Upper pair stowed behind base (sphere/opening mm)
+Half 50.15 49.33
+Double 50.15 49.33
+TwoFifths 50.15 49.33
+FiveHalves 50.15 49.33
+Ratio17 50.15 49.33
+Ratio30 50.15 49.33
+Pulse 50.15 49.33
+TwinPulse 50.15 49.33
+Geneva 50.15 49.33
+3. Tooth checks (pair, contact ratio, widened center distance, tip width mm)
+12 24 contact 1.262 at +0.3 1.071 tip 0.568
+12 30 contact 1.26 at +0.3 1.037 tip 0.457
+17 30 contact 1.28 at +0.3 1.031 tip 0.44
+20 20 contact 1.284 at +0.3 1.072 tip 0.576
+orbit OK 13.1
+orbit OK 12.93
+orbit OK 13.27
+Pulse ideal stopped phase OK
+TwinPulse ideal stopped phase OK
+4. Motion (mm unless deg)
+Geneva pin and lock sampled margins 0.195 0.417
+slide guide and pin gap 0.2
+rock guide and pin gap 0.207
+mid-dwell first lock contact (deg) -1.5
+mid-dwell first lock contact (deg) 1.5
+5. 3MF object counts, topology & build layout
+Double 7 OK
+FiveHalves 7 OK
+Geneva 7 OK
+Half 7 OK
+Left 4 OK
+Motion4 29 OK
+Orbit 8 OK
+Pulse 7 OK
+Ratio17 7 OK
+Ratio30 7 OK
+Ratio5 24 OK
+Ratio60 24 OK
+Relay 3 OK
+Right 4 OK
+Rock 5 OK
+Slide 5 OK
+Split 4 OK
+Start 3 OK
+Starter6 24 OK
+Straight 4 OK
+TwinPulse 7 OK
+TwoFifths 7 OK
