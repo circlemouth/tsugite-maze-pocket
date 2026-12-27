@@ -1,7 +1,7 @@
 from build import models
 from plate import make
 from pathlib import Path
-groups={'Try3':['Start','Straight','Slide'],
+groups={'Snap2':['Start','Straight'],'Try3':['Start','Straight','Slide'],
         'Starter6':['Start','Straight','Relay','Split','Slide','Rock'],
         'Ratio6':['Start','Relay','Half','Relay','TwoFifths','Relay'],
         'Display6':['Start','Relay','Geneva','Orbit','Pulse','TwinPulse'],

@@ -7,3 +7,4 @@ python dynamic.py
 python orbitgap.py
 python layout_test.py
 python joint_test.py
+python snap_check.py

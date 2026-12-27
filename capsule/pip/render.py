@@ -68,3 +68,24 @@ def scene(units,name,scale,center,offset,wh,poses):
 scene(starter,'link',146,(-20,0,12),(25,-180,220),(1500,880),[0,157])
 names=['Start','Relay','Straight','Left','Right','Split','Half','Double','TwoFifths','FiveHalves','Ratio17','Ratio30','Pulse','TwinPulse','Geneva','Slide','Rock','Orbit']
 scene([(k,(j%6-2.5)*59,(j//6-1)*59,0) for j,k in enumerate(names)],'family',365,(0,0,10),(0,-122,470),(2040,1120),[0,132])
+# View the latch from the print side (back of the toy).
+s.camera.location=(14,-57,155)
+s.camera.rotation_euler=(Vector((0,0,21))-s.camera.location).to_track_quat('-Z','Y').to_euler()
+s.camera.data.ortho_scale=43
+s.render.resolution_x=1250
+s.render.resolution_y=870
+s.cycles.samples=12
+for gap,y in [(5.5,8.7),(0,-8.7)]:
+    for k,x in [('Start',-9-gap/2),('Straight',18+gap/2)]:
+        for i,path in enumerate(sorted(Path('work/display').glob(k+'_*.stl'))):
+            b.ops.wm.stl_import(filepath=str(path.resolve()))
+            o=b.context.object
+            o.data.materials.append((copper if k=='Start' else steel) if not i else white)
+            o.location=(x,y,0)
+            if i and k=='Straight':
+                c=-9 if i==1 else 9
+                a=radians(11.25 if i==1 else -11.25)
+                o.rotation_euler.z=a
+                o.location=(x+c*(1-cos(a)),y-c*sin(a),0)
+s.render.filepath=os.path.abspath('snap.jpg')
+b.ops.render.render(write_still=True)

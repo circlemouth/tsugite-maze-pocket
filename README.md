@@ -1,8 +1,10 @@
 # Pocket Tsugite ｜ 手のひらでつなぐ継手迷路
 
-**新しい標準は [PIP18｜組立不要版](capsule/pip/README.md) です。** 65 mm級カプセルに1台ずつ入れ、歯車、軸、抜け止めを一緒に造形します。遊ぶときに各ユニットをつなぎます。全18種類、単体と混載で23枚の3MFを収録しました。
+**新しい標準は [PIP18 v2｜組立不要・連結強化版](capsule/pip/README.md) です。** 65 mm級カプセルに1台ずつ入れ、歯車、軸、抜け止めを一緒に造形します。遊ぶときに各ユニットをつなぎます。全18種類、単体と混載で24枚の3MFを収録しました。
 
-[最初の3個を試す](capsule/pip/plates/Try3.3mf) · [分岐付き6個](capsule/pip/plates/Starter6.3mf) · [全18種類](capsule/pip/README.md) · [検査表](capsule/pip/results.csv)
+[連結を試す2個](capsule/pip/plates/Snap2.3mf) · [往復を試す3個](capsule/pip/plates/Try3.3mf) · [分岐付き6個](capsule/pip/plates/Starter6.3mf) · [全18種類](capsule/pip/README.md) · [検査表](capsule/pip/results.csv)
+
+v2では固定枠の左右に弾性爪を設けました。凸側と凹側は両方ともv2を使用してください。[差し込み前後の拡大図](capsule/pip/snap.jpg)
 
 ![組立不要版の連結例。着色は機構の説明用](capsule/pip/link1.jpg)
 
