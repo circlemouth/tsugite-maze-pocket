@@ -1,0 +1,3 @@
+﻿middle,units,layout,moving_pairs,poses,step_deg,sampled_contacts
+K03,5,Start > Relay > K03 > Relay > K08,68,721,0.5,0
+K09,5,Start > Relay > K09 > Relay > K08,290,1441,0.5,0

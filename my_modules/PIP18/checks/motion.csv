@@ -1,0 +1,16 @@
+﻿id,from_deg,to_deg,step_deg,poses,pairs,unexpected_contacts,relays,notes
+K01,-18,18,0.1,361,14,0,1,
+K02,-25,25,0.1,501,25,0,2,
+K03,0,360,0.25,1441,18,0,2,
+K04,-150,0,0.25,601,9,0,1,
+K05,0,36,0.05,721,5,0,1,"elastic pawl, peak estimated rise 0.9808 mm, no force test"
+K06,0,360,0.25,1441,9,0,1,
+K07,-413,413,0.25,3305,9,0,1,"both stops checked at +/-53 deg by section at Z1.1, then one turn together"
+K08,0,360,0.25,1441,14,0,1,
+K09,-30,90,0.25,481,168,0,2,two pitches incl. transfer between straight and wrapped links
+K10,0,360,0.25,1441,20,0,1,upright gondolas under ideal gravity
+E08,0,360,0.5,721,18,0,2,
+F06,0,360,0.5,721,9,0,1,
+G06,0,360,0.5,721,9,0,1,
+H01,0,360,0.5,721,30,0,3,
+I03,0,360,0.5,721,9,0,1,
