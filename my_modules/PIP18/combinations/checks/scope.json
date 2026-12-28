@@ -1,0 +1,22 @@
+{
+  "scope": "mesh, layout and sampled kinematics",
+  "units": 30,
+  "plates": 46,
+  "new_plates": 44,
+  "ports": 57,
+  "pull_groups": 156,
+  "probes": 101,
+  "port_play_probes": 180,
+  "assemblies": 37,
+  "insertion_steps": 170,
+  "distinct_layouts": 32,
+  "layouts_without_earlier_parts": 30,
+  "compared_plates": true,
+  "physical_test": "not_tested",
+  "slice_check": "separate",
+  "print_approval": false,
+  "motion_poses": 44369,
+  "independent_poses": 5184,
+  "assemblies_poses": 42155,
+  "insertion_poses": 30530
+}

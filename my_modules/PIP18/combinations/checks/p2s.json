@@ -1,0 +1,777 @@
+{
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.15",
+    "enable_support": "0",
+    "fan_max_speed": "100",
+    "fan_min_speed": "100",
+    "filament_flow_ratio": "0.98",
+    "filament_settings_id": "\"Bambu PLA Basic @BBL P2S\"",
+    "filament_type": "PLA",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50",
+    "inner_wall_line_width": "0.45",
+    "inner_wall_speed": "300",
+    "layer_height": "0.2",
+    "line_width": "0.42",
+    "nozzle_diameter": "0.4",
+    "nozzle_temperature": "220",
+    "nozzle_temperature_initial_layer": "220",
+    "outer_wall_line_width": "0.42",
+    "outer_wall_speed": "200",
+    "print_sequence": "by layer",
+    "printer_model": "Bambu Lab P2S",
+    "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+    "raft_layers": "0",
+    "slow_down_layer_time": "4",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55",
+    "textured_plate_temp_initial_layer": "55",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "sparse_infill_pattern": "grid",
+    "minimum_sparse_infill_area": "100",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "bridge_speed": "50",
+    "infill_direction": "45"
+  },
+  "version": "02.09.01.70",
+  "layers": {
+    "L01": {
+      "Bridge": [
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L02": {
+      "Bridge": [
+        85,
+        102,
+        107,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        85,
+        101,
+        105,
+        106
+      ]
+    },
+    "L03": {
+      "Bridge": [
+        12,
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        11,
+        12,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L04": {
+      "Bridge": [
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L05": {
+      "Bridge": [
+        102,
+        111,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        90,
+        91,
+        101
+      ]
+    },
+    "L06": {
+      "Bridge": [
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L07": {
+      "Bridge": [
+        89,
+        102,
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L08": {
+      "Bridge": [
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        96
+      ]
+    },
+    "L09": {
+      "Bridge": [
+        91,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        90
+      ]
+    },
+    "L10": {
+      "Bridge": [
+        96,
+        108,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        86,
+        96
+      ]
+    },
+    "L11": {
+      "Bridge": [
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        87
+      ]
+    },
+    "L12": {
+      "Bridge": [
+        86,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        85
+      ]
+    },
+    "L13": {
+      "Bridge": [
+        86,
+        94,
+        112
+      ],
+      "Floating vertical shell": [
+        94,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        86,
+        94
+      ]
+    },
+    "L14": {
+      "Bridge": [],
+      "Floating vertical shell": [],
+      "Overhang wall": [
+        32
+      ]
+    },
+    "L15": {
+      "Bridge": [
+        96,
+        107,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        95,
+        107
+      ]
+    },
+    "L16": {
+      "Bridge": [
+        103,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        103
+      ]
+    },
+    "L17": {
+      "Bridge": [
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L18": {
+      "Bridge": [
+        14,
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        13,
+        14,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L19": {
+      "Bridge": [
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        27,
+        96
+      ]
+    },
+    "L20": {
+      "Bridge": [
+        102,
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        88,
+        101
+      ]
+    },
+    "L21": {
+      "Bridge": [
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        101
+      ]
+    },
+    "L22": {
+      "Bridge": [],
+      "Floating vertical shell": [],
+      "Overhang wall": []
+    },
+    "L23": {
+      "Bridge": [
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        102,
+        103,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        99,
+        101,
+        102
+      ]
+    },
+    "L24": {
+      "Bridge": [
+        87,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        86
+      ]
+    },
+    "L25": {
+      "Bridge": [
+        103,
+        112,
+        116
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        92,
+        103
+      ]
+    },
+    "L26": {
+      "Bridge": [
+        112
+      ],
+      "Floating vertical shell": [
+        93,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        92,
+        96
+      ]
+    },
+    "L27": {
+      "Bridge": [
+        57,
+        95,
+        100,
+        103,
+        107,
+        112
+      ],
+      "Floating vertical shell": [
+        56,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        94,
+        95,
+        100,
+        103
+      ]
+    },
+    "L28": {
+      "Bridge": [
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        112
+      ]
+    },
+    "L29": {
+      "Bridge": [
+        112
+      ],
+      "Floating vertical shell": [
+        111
+      ],
+      "Overhang wall": [
+        87
+      ]
+    },
+    "L30": {
+      "Bridge": [
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        112,
+        113
+      ]
+    },
+    "Start": {
+      "Bridge": [],
+      "Floating vertical shell": [],
+      "Overhang wall": []
+    },
+    "Relay": {
+      "Bridge": [],
+      "Floating vertical shell": [],
+      "Overhang wall": []
+    },
+    "Set1": {
+      "Bridge": [
+        12,
+        85,
+        102,
+        107,
+        111,
+        112
+      ],
+      "Floating vertical shell": [
+        11,
+        12,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        85,
+        90,
+        91,
+        101,
+        105,
+        106
+      ]
+    },
+    "Set2": {
+      "Bridge": [
+        86,
+        89,
+        91,
+        96,
+        102,
+        108,
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        85,
+        86,
+        87,
+        90,
+        96,
+        101
+      ]
+    },
+    "Set3": {
+      "Bridge": [
+        14,
+        86,
+        94,
+        96,
+        102,
+        103,
+        107,
+        112
+      ],
+      "Floating vertical shell": [
+        13,
+        14,
+        94,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        32,
+        86,
+        94,
+        95,
+        101,
+        103,
+        107
+      ]
+    },
+    "Set4": {
+      "Bridge": [
+        87,
+        102,
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        102,
+        103,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        27,
+        86,
+        88,
+        96,
+        99,
+        101,
+        102
+      ]
+    },
+    "Set5": {
+      "Bridge": [
+        57,
+        95,
+        100,
+        103,
+        107,
+        112,
+        113,
+        116
+      ],
+      "Floating vertical shell": [
+        56,
+        93,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        87,
+        92,
+        94,
+        95,
+        96,
+        100,
+        103,
+        112,
+        113
+      ]
+    },
+    "Bench9": {
+      "Bridge": [
+        57,
+        85,
+        95,
+        100,
+        102,
+        103,
+        107,
+        112
+      ],
+      "Floating vertical shell": [
+        56,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        27,
+        85,
+        87,
+        94,
+        95,
+        96,
+        100,
+        101,
+        103,
+        105,
+        106
+      ]
+    },
+    "Match9": {
+      "Bridge": [
+        89,
+        102,
+        103,
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        88,
+        101,
+        103
+      ]
+    },
+    "Route9": {
+      "Bridge": [
+        12,
+        96,
+        102,
+        103,
+        108,
+        112,
+        116
+      ],
+      "Floating vertical shell": [
+        11,
+        12,
+        93,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        86,
+        92,
+        96,
+        101,
+        103
+      ]
+    },
+    "Gate6": {
+      "Bridge": [
+        102,
+        111,
+        112,
+        113
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        90,
+        91,
+        101,
+        112,
+        113
+      ]
+    },
+    "Pulse6": {
+      "Bridge": [
+        14,
+        102,
+        112
+      ],
+      "Floating vertical shell": [
+        13,
+        14,
+        102,
+        103,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        99,
+        101,
+        102
+      ]
+    },
+    "Space9": {
+      "Bridge": [
+        86,
+        87,
+        91,
+        94,
+        112
+      ],
+      "Floating vertical shell": [
+        94,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        85,
+        86,
+        90,
+        94
+      ]
+    },
+    "Loops6": {
+      "Bridge": [
+        96,
+        107,
+        112
+      ],
+      "Floating vertical shell": [
+        111,
+        112
+      ],
+      "Overhang wall": [
+        32,
+        87,
+        95,
+        107
+      ]
+    },
+    "Fork9": {
+      "Bridge": [
+        57,
+        95,
+        96,
+        100,
+        102,
+        103,
+        107,
+        108,
+        112,
+        116
+      ],
+      "Floating vertical shell": [
+        56,
+        111,
+        112
+      ],
+      "Overhang wall": [
+        86,
+        92,
+        94,
+        95,
+        96,
+        100,
+        101,
+        103
+      ]
+    },
+    "Link6": {
+      "Bridge": [],
+      "Floating vertical shell": [],
+      "Overhang wall": []
+    }
+  }
+}

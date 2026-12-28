@@ -1,0 +1,38 @@
+﻿name,kit,extra,units,parameter,start,finish,poses,pairs,solids,connections,max_phase_error_deg,max_mesh_step_deg,max_reversal_error_deg,sampled_frame_mm2,overlap_mm3,overlap_x_mm,intersections
+ShortGrip,Bench9,,Start Relay L01 L08,degree,0.0,360.0,721,49,11,3,1.7763568394002505e-15,0.5,0.0,0.0,0.0,0.0,0
+WideGrip,Bench9,,Start Relay L02 Relay L08,degree,0.0,360.0,721,68,13,4,1.7763568394002505e-15,0.5,3.552713678800501e-15,0.0,0.0,0.0,0
+Lift,Bench9,,Start Relay L02 Relay L19,degree,0.0,360.0,721,95,15,4,1.7763568394002505e-15,0.5,3.552713678800501e-15,0.0,0.0,0.0,0
+Draw,Bench9,,Start Relay L01 L27,degree,0.0,360.0,721,49,11,3,1.7763568394002505e-15,0.5,0.0,0.0,0.0,0.0,0
+Paddle,Bench9,,L29 L08,degree,-14.0,14.0,225,9,5,1,0.0,0.125,0.0,0.0,0.0,0.0,0
+Phase,Match9,,Start Relay L06 Relay Start,degree,0.0,360.0,721,56,12,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Unlock,Match9,,Start Relay L07 Relay Start,path segment,0,4,1441,56,12,4,0.0,0.5000000000000284,8.881784197001252e-16,0.0,0.0,0.0,0
+Balance,Match9,,Start Relay L16 Relay Start,degree,0.0,360.0,721,95,15,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Subtract,Match9,,Start Relay L16 Relay Start,degree,0.0,360.0,721,95,15,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Higher,Match9,,Start Relay L20 Relay Start,degree,0.0,360.0,721,56,12,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Release,Match9,,Start Relay L21 Relay Start,half-step,0,24,2305,45,11,4,2.842170943040401e-14,0.31250000000005684,1.7763568394002505e-15,0.0,0.0,0.0,0
+LaneA,Route9,,Start Relay L25 Relay L10 Relay L03,degree,0.0,360.0,721,210,22,6,0.0,0.5,0.0,2.21e-06,5.7116e-06,7.629e-07,0
+LaneB,Route9,,Start Relay L25 Relay L10 Relay L03,degree,0.0,360.0,721,210,22,6,0.0,0.5,0.0,2.21e-06,5.7116e-06,7.629e-07,0
+Neutral,Route9,,Start Relay L25 Relay L10 Relay L03,degree,0.0,360.0,721,210,22,6,0.0,0.5,0.0,2.21e-06,5.7116e-06,7.629e-07,0
+Select,Route9,,Start Relay L25 Relay L10 Relay L03,mm,-2.247393887976342,2.247393887976342,181,210,22,6,3.552713678800501e-15,1.4585491443151517,3.552713678800501e-15,2.21e-06,5.7116e-06,7.629e-07,0
+Blower,Route9,,Start Relay L04 Relay L26,degree,0.0,360.0,721,56,12,4,5.684341886080802e-14,0.9285714285715585,1.1368683772161603e-13,0.0,0.0,0.0,0
+Wind,Gate6,,Start Relay L05 Relay L28,degree,0,493.0,987,81,14,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Finish,Gate6,,Start Relay L05 Relay L30,path segment,0,5,801,81,14,4,0.0,0.7500000000000142,1.3322676295501878e-15,0.0,0.0,0.0,0
+Overrun,Pulse6,,Start Relay L18 Relay L17,degree,0.0,360.0,721,81,14,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Chime,Pulse6,,Start Relay L17 Relay L23,degree,0.0,360.0,721,56,12,4,5.684341886080802e-14,0.9285714285715585,1.1368683772161603e-13,0.0,0.0,0.0,0
+Spatial,Space9,,Start Relay L09 Relay L12 Relay L24,degree,0.0,360.0,721,132,18,6,0.0,0.5,0.0,0.0,0.0,0.0,0
+Vane,Space9,,Start Relay L13 Relay L09,degree,0.0,360.0,721,68,13,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Weight,Space9,,Start Relay L22 Relay L12,path segment,0,4,1441,56,12,4,0.0,0.5000000000000853,0.0,0.0,0.0,0.0,0
+Roll,Loops6,,Start Relay L15 Relay L14,degree,0.0,360.0,721,56,12,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+Chamber,Loops6,,Start Relay L11 Relay L14,degree,0.0,360.0,721,56,12,4,0.0,0.5,0.0,0.0,0.0,0.0,0
+FreeSpin,Gate6,,Start Relay L05 Relay L28,path segment,0,3,1081,81,14,4,0.0,1.0000000000000568,0.0,0.0,0.0,0.0,0
+PauseDraw,Bench9,L05,Start Relay L05 Relay L01 L27,path segment,0,4,1441,138,18,5,1.7763568394002505e-15,1.0000000000001705,0.0,0.0,0.0,0.0,0
+Beats,Pulse6,Relay,Start Relay L18 Relay L17 Relay L23,degree,0.0,1440,2881,132,18,6,2.842170943040401e-14,0.5,5.684341886080802e-14,0.0,0.0,0.0,0
+ForkDraw,Fork9,,Start Relay L25 Relay L10 Relay Relay L01 L27,path segment,0,4,1921,342,28,8,3.552713678800501e-15,0.7500000000001705,7.105427357601002e-15,2.21e-06,5.7116e-06,7.629e-07,0
+EarlierRacks,Bench9,K01,Start Relay L02 Relay K01,degree,0.0,360.0,721,81,14,4,1.7763568394002505e-15,0.5,3.552713678800501e-15,0.0,0.0,0.0,0
+EarlierRod,Route9,K08,Start Relay L03 Relay K08,degree,0.0,1080,2161,68,13,4,5.684341886080802e-14,0.5,1.1368683772161603e-13,0.0,0.0,0.0,0
+ThumbLift,Bench9,,L29 L08 L19,degree,-14.0,14.0,225,42,10,2,0.0,0.125,0.0,0.0,0.0,0.0,0
+GearedPair,Match9,Relay L03,Start Relay L03 Relay L16 Relay Start,degree,0.0,360.0,721,169,20,6,1.4210854715202004e-14,0.5,2.842170943040401e-14,0.0,0.0,0.0,0
+Stride,Route9,L23,Start Relay L23 Relay L03 Relay L10,degree,0.0,1080,4321,132,18,6,5.684341886080802e-14,0.25,1.1368683772161603e-13,0.0,0.0,0.0,0
+ReverseMaze,Gate6,L03,Start Relay L03 Relay L30,path segment,0,5,801,56,12,4,1.4210854715202004e-14,1.1250000000000284,1.4210854715202004e-14,0.0,0.0,0.0,0
+Accumulator,Pulse6,Relay Relay L26 L28,Start Relay L18 Relay L17 Relay L26 Relay L28,degree,0.0,1800,3601,240,24,8,2.842170943040401e-14,0.5,5.684341886080802e-14,0.0,0.0,0.0,0
+TwoPlanes,Route9,Relay L24 L14,Start Relay L25 Relay L10 Relay L24 Relay L14,path segment,0,4,1921,315,27,8,3.552713678800501e-15,0.7500000000001705,7.105427357601002e-15,2.21e-06,5.7116e-06,7.629e-07,0
