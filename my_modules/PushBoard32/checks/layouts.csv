@@ -1,0 +1,501 @@
+﻿test,board,place,part,mark,key,clockwise_deg,guides
+Start,Grid43,1,Start,S01,B2,0,
+Start,Grid43,2,Relay,R,C2,0,
+Relay,Grid43,1,Start,S01,A2,0,
+Relay,Grid43,2,Relay,R,C2,0,
+Relay,Grid43,3,Relay,R,B2,180,
+Relay,Grid43,4,Relay,R,D2,0,
+Slide,Grid43,1,Start,S01,A2,0,
+Slide,Grid43,2,Relay,R,B2,180,
+Slide,Grid43,3,Slide,S03,C2,0,
+Rock,Grid43,1,Start,S01,A2,0,
+Rock,Grid43,2,Relay,R,B2,180,
+Rock,Grid43,3,Rock,S04,C2,0,
+Straight,Grid63,1,Straight,S05,C2,0,D2
+Straight,Grid63,2,Start,S01,A2,0,
+Straight,Grid63,3,Relay,R,B2,180,
+Straight,Grid63,4,Relay,R,E2,0,
+Left,Grid43,1,Left,S06,C2,0,D2
+Left,Grid43,2,Start,S01,A2,0,
+Left,Grid43,3,Relay,R,B2,180,
+Left,Grid43,4,Relay,R,D3,90,
+Right,Grid43,1,Right,S07,C3,0,D3
+Right,Grid43,2,Start,S01,A3,0,
+Right,Grid43,3,Relay,R,B3,180,
+Right,Grid43,4,Relay,R,D2,270,
+Split,Grid43,1,Split,S08,C2,0,D2
+Split,Grid43,2,Start,S01,A2,0,
+Split,Grid43,3,Relay,R,B2,180,
+Split,Grid43,4,Relay,R,D3,90,
+Split,Grid43,5,Relay,R,D1,270,
+Half,Grid63,1,Start,S01,A2,0,
+Half,Grid63,2,Relay,R,B2,180,
+Half,Grid63,3,RA,RA,E2,0,
+Half,Grid63,4,Half,S09,C2,0,D2
+Double,Grid63,1,Start,S01,A2,0,
+Double,Grid63,2,Relay,R,B2,180,
+Double,Grid63,3,RA,RA,E2,0,
+Double,Grid63,4,Double,S10,C2,0,D2
+TwoFifths,Grid63,1,Start,S01,A2,0,
+TwoFifths,Grid63,2,Relay,R,B2,180,
+TwoFifths,Grid63,3,RA,RA,E2,0,
+TwoFifths,Grid63,4,TwoFifths,S11,C2,0,D2
+FiveHalves,Grid63,1,Start,S01,A2,0,
+FiveHalves,Grid63,2,Relay,R,B2,180,
+FiveHalves,Grid63,3,RA,RA,E2,0,
+FiveHalves,Grid63,4,FiveHalves,S12,C2,0,D2
+Ratio17,Grid63,1,Start,S01,A2,0,
+Ratio17,Grid63,2,Relay,R,B2,180,
+Ratio17,Grid63,3,RA,RA,E2,0,
+Ratio17,Grid63,4,Ratio17,S13,C2,0,D2
+Ratio30,Grid63,1,Start,S01,A2,0,
+Ratio30,Grid63,2,Relay,R,B2,180,
+Ratio30,Grid63,3,RA,RA,E2,0,
+Ratio30,Grid63,4,Ratio30,S14,C2,0,D2
+Pulse,Grid63,1,Start,S01,A2,0,
+Pulse,Grid63,2,Relay,R,B2,180,
+Pulse,Grid63,3,RA,RA,E2,0,
+Pulse,Grid63,4,Pulse,S15,C2,0,D2
+TwinPulse,Grid63,1,Start,S01,A2,0,
+TwinPulse,Grid63,2,Relay,R,B2,180,
+TwinPulse,Grid63,3,RA,RA,E2,0,
+TwinPulse,Grid63,4,TwinPulse,S16,C2,0,D2
+Geneva,Grid43,1,Start,S01,A2,0,
+Geneva,Grid43,2,Relay,R,B2,180,
+Geneva,Grid43,3,Geneva,S17,C2,0,D2
+Orbit,Grid43,1,Start,S01,A2,0,
+Orbit,Grid43,2,Relay,R,B2,180,
+Orbit,Grid43,3,Orbit,S18,C2,0,
+K01,Grid43,1,K01,K01,C2,0,
+K01,Grid43,2,Start,S01,A2,0,
+K01,Grid43,3,Relay,R,B2,180,
+K02,Grid63,1,Start,S01,A2,0,
+K02,Grid63,2,Relay,R,B2,180,
+K02,Grid63,3,RA,RA,E2,0,
+K02,Grid63,4,K02,K02,C2,0,D2
+K03,Grid63,1,Start,S01,A2,0,
+K03,Grid63,2,Relay,R,B2,180,
+K03,Grid63,3,RA,RA,E2,0,
+K03,Grid63,4,K03,K03,C2,0,D2
+K04,Grid43,1,Start,S01,A2,0,
+K04,Grid43,2,Relay,R,B2,180,
+K04,Grid43,3,K04,K04,C2,0,
+K05,Grid43,1,Start,S01,A2,0,
+K05,Grid43,2,Relay,R,B2,180,
+K05,Grid43,3,K05,K05,C2,0,
+K06,Grid43,1,Start,S01,A2,0,
+K06,Grid43,2,Relay,R,B2,180,
+K06,Grid43,3,K06,K06,C2,0,
+K07,Grid43,1,Start,S01,A2,0,
+K07,Grid43,2,Relay,R,B2,180,
+K07,Grid43,3,K07,K07,C2,0,
+K08,Grid43,1,K08,K08,C2,0,
+K08,Grid43,2,Start,S01,A2,0,
+K08,Grid43,3,Relay,R,B2,180,
+K09,Grid63,1,Start,S01,A2,0,
+K09,Grid63,2,Relay,R,B2,180,
+K09,Grid63,3,RD,RD,E2,0,
+K09,Grid63,4,K09,K09,C2,0,D2
+K10,Grid43,1,Start,S01,A2,0,
+K10,Grid43,2,Relay,R,B2,180,
+K10,Grid43,3,K10,K10,C2,0,
+E08,Grid63,1,Start,S01,A2,0,
+E08,Grid63,2,Relay,R,B2,180,
+E08,Grid63,3,RA,RA,E2,0,
+E08,Grid63,4,E08,E08,C2,0,D2
+F06,Grid43,1,Start,S01,A2,0,
+F06,Grid43,2,Relay,R,B2,180,
+F06,Grid43,3,F06,F06,C2,0,
+G06,Grid43,1,Start,S01,A2,0,
+G06,Grid43,2,Relay,R,B2,180,
+G06,Grid43,3,G06,G06,C2,0,
+H01,Grid63,1,Start,S01,A2,0,
+H01,Grid63,2,Relay,R,B2,180,
+H01,Grid63,3,Relay,R,C3,90,
+H01,Grid63,4,RA,RA,E2,0,
+H01,Grid63,5,H01,H01,C2,0,D2
+I03,Grid43,1,I03,I03,C2,0,D2
+I03,Grid43,2,Start,S01,A2,0,
+I03,Grid43,3,Relay,R,B2,180,
+L01,Grid63,1,L27,L27,E2,0,
+L01,Grid63,2,Start,S01,A2,0,
+L01,Grid63,3,RA,RA,B2,180,
+L01,Grid63,4,L01,L01,C2,0,D2
+L02,Grid63,1,Start,S01,A2,0,
+L02,Grid63,2,Relay,R,B2,180,
+L02,Grid63,3,RA,RA,E2,0,
+L02,Grid63,4,L02,L02,C2,0,D2
+L03,Grid63,1,Start,S01,A2,0,
+L03,Grid63,2,Relay,R,B2,180,
+L03,Grid63,3,RA,RA,E2,0,
+L03,Grid63,4,L03,L03,C2,0,D2
+L04,Grid63,1,Start,S01,A2,0,
+L04,Grid63,2,Relay,R,B2,180,
+L04,Grid63,3,RA,RA,E2,0,
+L04,Grid63,4,L04,L04,C2,0,D2
+L05,Grid63,1,Start,S01,A2,0,
+L05,Grid63,2,Relay,R,B2,180,
+L05,Grid63,3,RA,RA,E2,0,
+L05,Grid63,4,L05,L05,C2,0,D2
+L06,Grid63,1,Start,S01,A2,0,
+L06,Grid63,2,Start,S01,F2,180,
+L06,Grid63,3,Relay,R,B2,180,
+L06,Grid63,4,RA,RA,E2,0,
+L06,Grid63,5,L06,L06,C2,0,D2
+L07,Grid63,1,Start,S01,A2,0,
+L07,Grid63,2,Start,S01,F2,180,
+L07,Grid63,3,Relay,R,B2,180,
+L07,Grid63,4,RA,RA,E2,0,
+L07,Grid63,5,L07,L07,C2,0,D2
+L08,Grid63,1,L08,L08,C2,0,D2
+L08,Grid63,2,Start,S01,A2,0,
+L08,Grid63,3,Relay,R,B2,180,
+L08,Grid63,4,Relay,R,E2,0,
+L09,Grid43,1,Start,S01,A2,0,
+L09,Grid43,2,Relay,R,B2,180,
+L09,Grid43,3,Relay,R,D2,0,
+L09,Grid43,4,L09,L09,C2,0,
+L10,Grid63,1,Start,S01,A2,0,
+L10,Grid63,2,Relay,R,B2,180,
+L10,Grid63,3,Relay,R,E2,0,
+L10,Grid63,4,L10,L10,C2,0,D2
+L11,Grid43,1,Start,S01,A2,0,
+L11,Grid43,2,Relay,R,B2,180,
+L11,Grid43,3,Relay,R,D2,0,
+L11,Grid43,4,L11,L11,C2,0,
+L12,Grid43,1,Start,S01,A2,0,
+L12,Grid43,2,Relay,R,B2,180,
+L12,Grid43,3,Relay,R,D2,0,
+L12,Grid43,4,L12,L12,C2,0,
+L13,Grid43,1,Start,S01,A2,0,
+L13,Grid43,2,Relay,R,B2,180,
+L13,Grid43,3,Relay,R,D2,0,
+L13,Grid43,4,L13,L13,C2,0,
+L14,Grid43,1,Start,S01,A2,0,
+L14,Grid43,2,Relay,R,B2,180,
+L14,Grid43,3,Relay,R,D2,0,
+L14,Grid43,4,L14,L14,C2,0,
+L15,Grid43,1,Start,S01,A2,0,
+L15,Grid43,2,Relay,R,B2,180,
+L15,Grid43,3,Relay,R,D2,0,
+L15,Grid43,4,L15,L15,C2,0,
+L16,Grid63,1,Start,S01,A2,0,
+L16,Grid63,2,Start,S01,F2,180,
+L16,Grid63,3,Relay,R,B2,180,
+L16,Grid63,4,RE,RE,E2,0,
+L16,Grid63,5,L16,L16,C2,0,D2
+L17,Grid63,1,Start,S01,A2,0,
+L17,Grid63,2,Relay,R,B2,180,
+L17,Grid63,3,RA,RA,E2,0,
+L17,Grid63,4,L17,L17,C2,0,D2
+L18,Grid63,1,Start,S01,A2,0,
+L18,Grid63,2,Relay,R,B2,180,
+L18,Grid63,3,RA,RA,E2,0,
+L18,Grid63,4,L18,L18,C2,0,D2
+L19,Grid63,1,L19,L19,C2,0,D2
+L19,Grid63,2,Start,S01,A2,0,
+L19,Grid63,3,Relay,R,B2,180,
+L19,Grid63,4,Relay,R,E2,0,
+L20,Grid63,1,Start,S01,A2,0,
+L20,Grid63,2,Start,S01,F2,180,
+L20,Grid63,3,Relay,R,B2,180,
+L20,Grid63,4,RA,RA,E2,0,
+L20,Grid63,5,L20,L20,C2,0,D2
+L21,Grid63,1,Start,S01,A2,0,
+L21,Grid63,2,Start,S01,F2,180,
+L21,Grid63,3,Relay,R,B2,180,
+L21,Grid63,4,RA,RA,E2,0,
+L21,Grid63,5,L21,L21,C2,0,D2
+L22,Grid43,1,Start,S01,A2,0,
+L22,Grid43,2,Relay,R,B2,180,
+L22,Grid43,3,Relay,R,D2,0,
+L22,Grid43,4,L22,L22,C2,0,
+L23,Grid43,1,Start,S01,A2,0,
+L23,Grid43,2,Relay,R,B2,180,
+L23,Grid43,3,Relay,R,D2,0,
+L23,Grid43,4,L23,L23,C2,0,
+L24,Grid43,1,Start,S01,A2,0,
+L24,Grid43,2,Relay,R,B2,180,
+L24,Grid43,3,Relay,R,D2,0,
+L24,Grid43,4,L24,L24,C2,0,
+L25,Grid63,1,Start,S01,A2,0,
+L25,Grid63,2,Relay,R,B2,180,
+L25,Grid63,3,RC,RC,E3,0,
+L25,Grid63,4,RB,RB,E1,0,
+L25,Grid63,5,L25,L25,C2,0,D3 D1
+L26,Grid63,1,Start,S01,A2,0,
+L26,Grid63,2,Relay,R,B2,180,
+L26,Grid63,3,Relay,R,E2,0,
+L26,Grid63,4,L26,L26,C2,0,D2
+L27,Grid43,1,L27,L27,C2,0,
+L27,Grid43,2,Start,S01,A2,0,
+L27,Grid43,3,Relay,R,B2,180,
+L28,Grid43,1,Start,S01,A2,0,
+L28,Grid43,2,Relay,R,B2,180,
+L28,Grid43,3,L28,L28,C2,0,
+L29,Grid43,1,L29,L29,B2,0,
+L29,Grid43,2,Relay,R,C2,0,
+L30,Grid43,1,Start,S01,A2,0,
+L30,Grid43,2,Relay,R,B2,180,
+L30,Grid43,3,L30,L30,C2,0,
+ShortGrip,Grid63,1,Start,S01,A2,0,
+ShortGrip,Grid63,2,L08,L08,E2,0,F2
+ShortGrip,Grid63,3,RA,RA,B2,180,
+ShortGrip,Grid63,4,L01,L01,C2,0,D2
+WideGrip,Grid73,1,Start,S01,A2,0,
+WideGrip,Grid73,2,L08,L08,F2,0,G2
+WideGrip,Grid73,3,Relay,R,B2,0,
+WideGrip,Grid73,4,RA,RA,E2,0,
+WideGrip,Grid73,5,L02,L02,C2,0,D2
+Lift,Grid73,1,Start,S01,A2,0,
+Lift,Grid73,2,L19,L19,F2,0,G2
+Lift,Grid73,3,Relay,R,B2,0,
+Lift,Grid73,4,RA,RA,E2,0,
+Lift,Grid73,5,L02,L02,C2,0,D2
+Draw,Grid63,1,Start,S01,A2,0,
+Draw,Grid63,2,L27,L27,E2,0,
+Draw,Grid63,3,RA,RA,B2,180,
+Draw,Grid63,4,L01,L01,C2,0,D2
+Paddle,Grid43,1,L29,L29,A2,0,
+Paddle,Grid43,2,L08,L08,B2,0,C2
+Phase,Grid63,1,Start,S01,A2,0,
+Phase,Grid63,2,Start,S01,F2,180,
+Phase,Grid63,3,Relay,R,B2,0,
+Phase,Grid63,4,RA,RA,E2,0,
+Phase,Grid63,5,L06,L06,C2,0,D2
+Unlock,Grid63,1,Start,S01,A2,0,
+Unlock,Grid63,2,Start,S01,F2,180,
+Unlock,Grid63,3,Relay,R,B2,0,
+Unlock,Grid63,4,RA,RA,E2,0,
+Unlock,Grid63,5,L07,L07,C2,0,D2
+Balance,Grid63,1,Start,S01,A2,0,
+Balance,Grid63,2,Start,S01,F2,180,
+Balance,Grid63,3,Relay,R,B2,0,
+Balance,Grid63,4,RE,RE,E2,0,
+Balance,Grid63,5,L16,L16,C2,0,D2
+Subtract,Grid63,1,Start,S01,A2,0,
+Subtract,Grid63,2,Start,S01,F2,180,
+Subtract,Grid63,3,Relay,R,B2,0,
+Subtract,Grid63,4,RE,RE,E2,0,
+Subtract,Grid63,5,L16,L16,C2,0,D2
+Higher,Grid63,1,Start,S01,A2,0,
+Higher,Grid63,2,Start,S01,F2,180,
+Higher,Grid63,3,Relay,R,B2,0,
+Higher,Grid63,4,RA,RA,E2,0,
+Higher,Grid63,5,L20,L20,C2,0,D2
+Release,Grid63,1,Start,S01,A2,0,
+Release,Grid63,2,Start,S01,F2,180,
+Release,Grid63,3,Relay,R,B2,0,
+Release,Grid63,4,RA,RA,E2,0,
+Release,Grid63,5,L21,L21,C2,0,D2
+LaneA,Grid73,1,Start,S01,A2,0,
+LaneA,Grid73,2,L10,L10,F3,0,G3
+LaneA,Grid73,3,Relay,R,B2,0,
+LaneA,Grid73,4,RC,RC,E3,0,
+LaneA,Grid73,5,L25,L25,C2,0,D3 D1
+LaneA,Grid73,6,RB,RB,E1,0,
+LaneA,Grid73,7,L03,L03,F1,0,G1
+LaneB,Grid73,1,Start,S01,A2,0,
+LaneB,Grid73,2,L10,L10,F3,0,G3
+LaneB,Grid73,3,Relay,R,B2,0,
+LaneB,Grid73,4,RC,RC,E3,0,
+LaneB,Grid73,5,RB,RB,E1,0,
+LaneB,Grid73,6,L25,L25,C2,0,D3 D1
+LaneB,Grid73,7,L03,L03,F1,0,G1
+Neutral,Grid73,1,Start,S01,A2,0,
+Neutral,Grid73,2,L10,L10,F3,0,G3
+Neutral,Grid73,3,Relay,R,B2,0,
+Neutral,Grid73,4,RC,RC,E3,0,
+Neutral,Grid73,5,RB,RB,E1,0,
+Neutral,Grid73,6,L25,L25,C2,0,D3 D1
+Neutral,Grid73,7,L03,L03,F1,0,G1
+Select,Grid73,1,Start,S01,A2,0,
+Select,Grid73,2,L10,L10,F3,0,G3
+Select,Grid73,3,Relay,R,B2,0,
+Select,Grid73,4,RC,RC,E3,0,
+Select,Grid73,5,RB,RB,E1,0,
+Select,Grid73,6,L25,L25,C2,0,D3 D1
+Select,Grid73,7,L03,L03,F1,0,G1
+Blower,Grid73,1,Start,S01,A2,0,
+Blower,Grid73,2,Relay,R,B2,0,
+Blower,Grid73,3,RA,RA,E2,0,
+Blower,Grid73,4,L04,L04,C2,0,D2
+Blower,Grid73,5,L26,L26,F2,0,G2
+Wind,Grid63,1,Start,S01,A2,0,
+Wind,Grid63,2,Relay,R,B2,0,
+Wind,Grid63,3,RA,RA,E2,0,
+Wind,Grid63,4,L05,L05,C2,0,D2
+Wind,Grid63,5,L28,L28,F2,0,
+Finish,Grid63,1,Start,S01,A2,0,
+Finish,Grid63,2,Relay,R,B2,0,
+Finish,Grid63,3,RA,RA,E2,0,
+Finish,Grid63,4,L05,L05,C2,0,D2
+Finish,Grid63,5,L30,L30,F2,0,
+Overrun,Grid73,1,Start,S01,A2,0,
+Overrun,Grid73,2,Relay,R,B2,0,
+Overrun,Grid73,3,RA,RA,E2,0,
+Overrun,Grid73,4,L18,L18,C2,0,D2
+Overrun,Grid73,5,L17,L17,F2,0,G2
+Chime,Grid63,1,Start,S01,A2,0,
+Chime,Grid63,2,L23,L23,F2,0,
+Chime,Grid63,3,Relay,R,B2,0,
+Chime,Grid63,4,RA,RA,E2,0,
+Chime,Grid63,5,L17,L17,C2,0,D2
+Spatial,Grid73,1,Start,S01,A2,0,
+Spatial,Grid73,2,Relay,R,B2,0,
+Spatial,Grid73,3,Relay,R,D2,0,
+Spatial,Grid73,4,L09,L09,C2,0,
+Spatial,Grid73,5,Relay,R,F2,0,
+Spatial,Grid73,6,L12,L12,E2,0,
+Spatial,Grid73,7,L24,L24,G2,0,
+Vane,Grid63,1,Start,S01,A2,0,
+Vane,Grid63,2,Relay,R,B2,0,
+Vane,Grid63,3,Relay,R,D2,0,
+Vane,Grid63,4,L13,L13,C2,0,
+Vane,Grid63,5,L09,L09,E2,0,
+Weight,Grid63,1,Start,S01,A2,0,
+Weight,Grid63,2,Relay,R,B2,0,
+Weight,Grid63,3,Relay,R,D2,0,
+Weight,Grid63,4,L22,L22,C2,0,
+Weight,Grid63,5,L12,L12,E2,0,
+Roll,Grid63,1,Start,S01,A2,0,
+Roll,Grid63,2,Relay,R,B2,0,
+Roll,Grid63,3,Relay,R,D2,0,
+Roll,Grid63,4,L15,L15,C2,0,
+Roll,Grid63,5,L14,L14,E2,0,
+Chamber,Grid63,1,Start,S01,A2,0,
+Chamber,Grid63,2,Relay,R,B2,0,
+Chamber,Grid63,3,Relay,R,D2,0,
+Chamber,Grid63,4,L11,L11,C2,0,
+Chamber,Grid63,5,L14,L14,E2,0,
+FreeSpin,Grid63,1,Start,S01,A2,0,
+FreeSpin,Grid63,2,Relay,R,B2,0,
+FreeSpin,Grid63,3,RA,RA,E2,0,
+FreeSpin,Grid63,4,L05,L05,C2,0,D2
+FreeSpin,Grid63,5,L28,L28,F2,0,
+PauseDraw,2 Grid65 + 2 Join,1,Start,S01,C3,0,
+PauseDraw,2 Grid65 + 2 Join,2,L27,L27,J3,0,
+PauseDraw,2 Grid65 + 2 Join,3,Relay,R,D3,0,
+PauseDraw,2 Grid65 + 2 Join,4,RF,RF,G3,0,
+PauseDraw,2 Grid65 + 2 Join,5,L05,L05,E3,0,F3
+PauseDraw,2 Grid65 + 2 Join,6,L01,L01,H3,0,I3
+Beats,2 Grid65 + 2 Join,1,Start,S01,B3,0,
+Beats,2 Grid65 + 2 Join,2,L23,L23,J3,0,
+Beats,2 Grid65 + 2 Join,3,Relay,R,C3,0,
+Beats,2 Grid65 + 2 Join,4,RA,RA,F3,0,
+Beats,2 Grid65 + 2 Join,5,L18,L18,D3,0,E3
+Beats,2 Grid65 + 2 Join,6,RA,RA,I3,0,
+Beats,2 Grid65 + 2 Join,7,L17,L17,G3,0,H3
+ForkDraw,2 Grid65 + 2 Join,1,Start,S01,B3,0,
+ForkDraw,2 Grid65 + 2 Join,2,L10,L10,G4,0,H4
+ForkDraw,2 Grid65 + 2 Join,3,L27,L27,J2,0,
+ForkDraw,2 Grid65 + 2 Join,4,Relay,R,C3,0,
+ForkDraw,2 Grid65 + 2 Join,5,RC,RC,F4,0,
+ForkDraw,2 Grid65 + 2 Join,6,RB,RB,F2,0,
+ForkDraw,2 Grid65 + 2 Join,7,L25,L25,D3,0,E4 E2
+ForkDraw,2 Grid65 + 2 Join,8,RA,RA,G2,180,
+ForkDraw,2 Grid65 + 2 Join,9,L01,L01,H2,0,I2
+EarlierRacks,Grid63,1,Start,S01,A2,0,
+EarlierRacks,Grid63,2,K01,K01,F2,0,
+EarlierRacks,Grid63,3,Relay,R,B2,0,
+EarlierRacks,Grid63,4,RA,RA,E2,0,
+EarlierRacks,Grid63,5,L02,L02,C2,0,D2
+EarlierRod,Grid63,1,Start,S01,A2,0,
+EarlierRod,Grid63,2,K08,K08,F2,0,
+EarlierRod,Grid63,3,Relay,R,B2,0,
+EarlierRod,Grid63,4,RA,RA,E2,0,
+EarlierRod,Grid63,5,L03,L03,C2,0,D2
+ThumbLift,Grid63,1,L29,L29,A2,0,
+ThumbLift,Grid63,2,L08,L08,B2,0,C2
+ThumbLift,Grid63,3,L19,L19,D2,0,E2
+GearedPair,2 Grid65 + 2 Join,1,Start,S01,B3,0,
+GearedPair,2 Grid65 + 2 Join,2,Start,S01,J3,180,
+GearedPair,2 Grid65 + 2 Join,3,Relay,R,C3,0,
+GearedPair,2 Grid65 + 2 Join,4,RA,RA,F3,0,
+GearedPair,2 Grid65 + 2 Join,5,L03,L03,D3,0,E3
+GearedPair,2 Grid65 + 2 Join,6,RE,RE,I3,0,
+GearedPair,2 Grid65 + 2 Join,7,L16,L16,G3,0,H3
+Stride,2 Grid65 + 2 Join,1,Start,S01,B3,0,
+Stride,2 Grid65 + 2 Join,2,L10,L10,I3,0,J3
+Stride,2 Grid65 + 2 Join,3,Relay,R,C3,0,
+Stride,2 Grid65 + 2 Join,4,Relay,R,E3,0,
+Stride,2 Grid65 + 2 Join,5,L23,L23,D3,0,
+Stride,2 Grid65 + 2 Join,6,RA,RA,H3,0,
+Stride,2 Grid65 + 2 Join,7,L03,L03,F3,0,G3
+ReverseMaze,Grid63,1,Start,S01,A2,0,
+ReverseMaze,Grid63,2,Relay,R,B2,0,
+ReverseMaze,Grid63,3,RA,RA,E2,0,
+ReverseMaze,Grid63,4,L03,L03,C2,0,D2
+ReverseMaze,Grid63,5,L30,L30,F2,0,
+Accumulator,2 Grid65 + 2 Join,1,Start,S01,A3,0,
+Accumulator,2 Grid65 + 2 Join,2,Relay,R,B3,0,
+Accumulator,2 Grid65 + 2 Join,3,RA,RA,E3,0,
+Accumulator,2 Grid65 + 2 Join,4,L18,L18,C3,0,D3
+Accumulator,2 Grid65 + 2 Join,5,RA,RA,H3,0,
+Accumulator,2 Grid65 + 2 Join,6,L17,L17,F3,0,G3
+Accumulator,2 Grid65 + 2 Join,7,Relay,R,K3,0,
+Accumulator,2 Grid65 + 2 Join,8,L26,L26,I3,0,J3
+Accumulator,2 Grid65 + 2 Join,9,L28,L28,L3,0,
+TwoPlanes,2 Grid65 + 2 Join,1,Start,S01,B3,0,
+TwoPlanes,2 Grid65 + 2 Join,2,Relay,R,C3,0,
+TwoPlanes,2 Grid65 + 2 Join,3,RC,RC,F4,0,
+TwoPlanes,2 Grid65 + 2 Join,4,Relay,R,I4,0,
+TwoPlanes,2 Grid65 + 2 Join,5,L10,L10,G4,0,H4
+TwoPlanes,2 Grid65 + 2 Join,6,L24,L24,J4,0,
+TwoPlanes,2 Grid65 + 2 Join,7,RB,RB,F2,0,
+TwoPlanes,2 Grid65 + 2 Join,8,L25,L25,D3,0,E4 E2
+TwoPlanes,2 Grid65 + 2 Join,9,L14,L14,G2,0,
+Try3,Grid43,1,Start,S01,A2,0,
+Try3,Grid43,2,K08,K08,C2,0,
+Try3,Grid43,3,Relay,R,B2,0,
+Parallel7,Grid65,1,Start,S01,A2,0,
+Parallel7,Grid65,2,K08,K08,F2,0,
+Parallel7,Grid65,3,L10,L10,C4,90,C5
+Parallel7,Grid65,4,Relay,R,B2,0,
+Parallel7,Grid65,5,RA,RA,E2,0,
+Parallel7,Grid65,6,H01,H01,C2,0,D2
+Parallel7,Grid65,7,Relay,R,C3,90,
+Planet7,Grid65,1,Start,S01,A2,0,
+Planet7,Grid65,2,L10,L10,C4,90,C5
+Planet7,Grid65,3,Relay,R,B2,0,
+Planet7,Grid65,4,RA,RA,E2,0,
+Planet7,Grid65,5,H01,H01,C2,0,D2
+Planet7,Grid65,6,L14,L14,F2,0,
+Planet7,Grid65,7,Relay,R,C3,90,
+Slow5,Grid63,1,Start,S01,A2,0,
+Slow5,Grid63,2,K08,K08,F2,0,
+Slow5,Grid63,3,Relay,R,B2,0,
+Slow5,Grid63,4,RA,RA,E2,0,
+Slow5,Grid63,5,Half,S09,C2,0,D2
+Ellipse5,Grid63,1,Start,S01,A2,0,
+Ellipse5,Grid63,2,K08,K08,F2,0,
+Ellipse5,Grid63,3,Relay,R,B2,0,
+Ellipse5,Grid63,4,RA,RA,E2,0,
+Ellipse5,Grid63,5,K03,K03,C2,0,D2
+Chain5,Grid63,1,Start,S01,A2,0,
+Chain5,Grid63,2,Relay,R,B2,0,
+Chain5,Grid63,3,RD,RD,E2,0,
+Chain5,Grid63,4,K09,K09,C2,0,D2
+Chain5,Grid63,5,K08,K08,F2,0,
+Split5,Grid43,1,Start,S01,A2,0,
+Split5,Grid43,2,Split,S08,C2,0,D2
+Split5,Grid43,3,Slide,S03,D3,90,
+Split5,Grid43,4,Rock,S04,D1,270,
+Split5,Grid43,5,Relay,R,B2,0,
+TurnL,Grid43,1,Start,S01,A2,0,
+TurnL,Grid43,2,Left,S06,C2,0,D2
+TurnL,Grid43,3,K08,K08,D3,90,
+TurnL,Grid43,4,Relay,R,B2,0,
+TurnR,Grid43,1,Start,S01,A3,0,
+TurnR,Grid43,2,Right,S07,C3,0,D3
+TurnR,Grid43,3,K08,K08,D2,270,
+TurnR,Grid43,4,Relay,R,B3,0,
+Straight3,Grid43,1,Start,S01,A2,0,
+Straight3,Grid43,2,Straight,S05,B2,0,C2
+Straight3,Grid43,3,Slide,S03,D2,0,
+Starter6,Grid63,1,Start,S01,A2,0,
+Starter6,Grid63,2,Straight,S05,B2,0,C2
+Starter6,Grid63,3,Split,S08,E2,0,F2
+Starter6,Grid63,4,Slide,S03,F3,90,
+Starter6,Grid63,5,Rock,S04,F1,270,
+Starter6,Grid63,6,Relay,R,D2,0,
